@@ -125,6 +125,7 @@ svg [fill="#B9B0D6"]{fill:#A9BDB2}
 svg [stroke="#8F86B0"]{stroke:#7E9488}
 svg [stroke="#B79B78"]{stroke:#9AA68F}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:20px}.hd img{width:176px;height:176px;flex:none;margin:-12px 0 -8px}@media (max-width:560px){.hd img{width:104px;height:104px;margin:0}}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;align-items:center}@media (max-width:640px){.card.wide{grid-template-columns:1fr}}
 .foot{margin-top:72px;color:var(--mute);font-size:.95rem}
 .view[hidden]{display:none}
 @media (max-width:560px){.pair{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:0}.facts dd{margin-bottom:10px}}
